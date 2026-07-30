@@ -1,0 +1,13 @@
+# Fichiers système macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environnement PyCharm / IDE
+.idea/
+.vscode/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.class

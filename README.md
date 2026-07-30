@@ -5,7 +5,7 @@ Un jeu d'arcade en 2D développé en Python avec **Pygame**. Ce projet a été r
 ---
 
 ## 📸 Aperçu du jeu
-> [Gameplay](assets/gameplay.png)
+> [Gameplay](assets/Gameplay.png)
 
 ---
 
